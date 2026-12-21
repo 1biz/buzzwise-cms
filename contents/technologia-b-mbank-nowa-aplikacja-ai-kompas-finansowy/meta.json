@@ -1,0 +1,23 @@
+{
+  "title": "mBank testuje nową apkę z AI. Kompas Finansowy sprawdzi twój portfel",
+  "lead": "Pilotaż dla 100 tys. klientów ruszył 2 grudnia. Asystent mAsystent, uproszczony pulpit i Kompas Finansowy – a nowa wersja ma trafić do wszystkich przed wakacjami 2027.",
+  "slug": "technologia-b-mbank-nowa-aplikacja-ai-kompas-finansowy",
+  "category": "Technologia",
+  "categorySlug": "technologia",
+  "author": "Redakcja buzzwise.pl",
+  "publishedAt": "2026-12-10T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g05a68e3de52128855fe2661bfe380ca26e8a101acced2443f4960513f9c6daa6808d331525f1cacdff393015ac676a51a75a5e1fc6b7f79312749afcaf204b29_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "mBank wyznacza kierunek bankowości na kolejne lata – informacja prasowa (30.11.2026)",
+      "url": "https://pl.media.mbank.pl/479415-mbank-wyznaczyl-kierunek-bankowosci-na-kolejne-lata-w-centrum-nowej-aplikacji-kompas-finansowy-i-zdrowe-finanse"
+    },
+    {
+      "title": "Nowa aplikacja mBanku z AI i Kompasem Finansowym. Pilotaż od 2 grudnia – Polskie Radio 24 (01.12.2026)",
+      "url": "https://polskieradio24.pl/pieniadze/nowa-aplikacja-mbanku-z-ai-i-kompasem-finansowym-pilotaz-od-2-grudnia"
+    }
+  ]
+}

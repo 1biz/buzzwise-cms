@@ -1,0 +1,31 @@
+{
+  "title": "Stopy NBP bez zmian: kredyt nie tanieje, ale raty mogą drgnąć",
+  "lead": "RPP nie zmieniła stóp: referencyjna wynosi 3,75 proc. Co to oznacza dla kredytobiorców i dla tych, którzy planują kredyt w 2027 roku?",
+  "slug": "gospodarka-b-stopy-nbp-bez-zmian-raty-wibor",
+  "category": "Gospodarka",
+  "categorySlug": "gospodarka",
+  "author": "Redakcja buzzwise.pl",
+  "publishedAt": "2026-12-18T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g8a34c1d426f6ba0e98f2c80c4984626fc4f43d95f010634b7ebabc3e5fdc03080f0581170554e9af4949cba30dd1fd67ca81188a34ce52a10a3c9067e6837b97_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "RPP nie zmienia stóp w grudniu. Stopa referencyjna NBP zostaje na 3,75% – KredytPolska",
+      "url": "https://kredytpolska.pl/aktualnosci/rpp-grudzien-2026-stopy-bez-zmian/"
+    },
+    {
+      "title": "Inflacja bazowa – NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/inflacja-bazowa/"
+    },
+    {
+      "title": "Inflacja spadła do 3,1 proc. Paliwa tanieją, ale prognozy na 2027 rok nie są już tak dobre – Faktura.pl",
+      "url": "https://portal.faktura.pl/finanse/zadbaj-o-swoj-portfel/inflacja-listopad-2026-dane-gus-prognozy-2027/"
+    },
+    {
+      "title": "Wskaźniki cen towarów i usług konsumpcyjnych w listopadzie 2026 r. – GUS",
+      "url": "https://publikacje.new.stat.gov.pl/portal-publikacje/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r"
+    }
+  ]
+}

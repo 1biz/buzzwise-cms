@@ -1,0 +1,31 @@
+{
+  "title": "Inflacja spadła do 3,1 proc. Dlaczego portfel i tak nie czuje ulgi",
+  "lead": "GUS potwierdził: w listopadzie ceny były o 3,1 proc. wyższe niż rok wcześniej. Paliwa potaniały, ale usługi drożeją szybciej niż towary.",
+  "slug": "gospodarka-b-inflacja-listopad-2026-3-1-proc",
+  "category": "Gospodarka",
+  "categorySlug": "gospodarka",
+  "author": "Redakcja buzzwise.pl",
+  "publishedAt": "2026-12-15T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g5df3aaf827881a859f1f0601dab8a2e00ca3d622815ec05cb1c0f1790d8ac519e248453616f12dfcfc9587708ab90e23600626be9ac14bd664f9839eb8b86460_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Wskaźniki cen towarów i usług konsumpcyjnych w listopadzie 2026 r. – GUS",
+      "url": "https://publikacje.new.stat.gov.pl/portal-publikacje/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r"
+    },
+    {
+      "title": "Inflacja bazowa – NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/inflacja-bazowa/"
+    },
+    {
+      "title": "Inflacja spadła do 3,1 proc. Paliwa tanieją, ale prognozy na 2027 rok nie są już tak dobre – Faktura.pl",
+      "url": "https://portal.faktura.pl/finanse/zadbaj-o-swoj-portfel/inflacja-listopad-2026-dane-gus-prognozy-2027/"
+    },
+    {
+      "title": "RPP nie zmienia stóp w grudniu. Stopa referencyjna NBP zostaje na 3,75% – KredytPolska",
+      "url": "https://kredytpolska.pl/aktualnosci/rpp-grudzien-2026-stopy-bez-zmian/"
+    }
+  ]
+}

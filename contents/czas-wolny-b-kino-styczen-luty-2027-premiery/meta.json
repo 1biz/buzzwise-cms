@@ -1,0 +1,27 @@
+{
+  "title": "Kino w styczniu i lutym 2027: Wildwood, Narnia i Angry Birds 3",
+  "lead": "Pierwsze miesiące 2027 roku w kinach zapowiadają się barwnie: animacje, fantasy i kontynuacje. Daty z kalendarza FDB mogą się jeszcze zmienić.",
+  "slug": "czas-wolny-b-kino-styczen-luty-2027-premiery",
+  "category": "Czas wolny",
+  "categorySlug": "czas-wolny",
+  "author": "Redakcja buzzwise.pl",
+  "publishedAt": "2026-12-18T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/gad6a944d42b44245b6b3a2e08fe3c1118048e928ea6515ccdb4ba684401eb1dc88ec3b5cec79bb4bbda71381c38cf4cf191e90a0a71c103a4937c4eb41932283_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Premiery i zapowiedzi 2027 – styczeń, FDB",
+      "url": "https://fdb.pl/premiery/2027/1"
+    },
+    {
+      "title": "Premiery i zapowiedzi 2027 – luty, FDB",
+      "url": "https://fdb.pl/premiery/2027/2"
+    },
+    {
+      "title": "Premiery i zapowiedzi 2027 – marzec, FDB",
+      "url": "https://fdb.pl/premiery/2027/3"
+    }
+  ]
+}
